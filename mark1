@@ -1,1 +1,20 @@
+#!/bin/bash
 
+echo "Enter the Mark: "
+read mark
+
+if [ $mark -gt 90 ]
+then
+    echo "Distinction"
+elif [ $mark -gt 75 ]
+then
+    echo "First class"
+elif [ $mark -gt 60 ]
+then
+    echo "Second class"
+elif [ $mark -gt 35 ]
+then 
+    echo "PASS"
+else
+    echo "FAIL!"
+fi
